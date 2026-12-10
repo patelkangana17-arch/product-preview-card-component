@@ -33,8 +33,9 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add your Frontend Mentor solution URL]
-- Live Site URL: [Add your GitHub Pages URL]
+- Solution URL: [https://www.frontendmentor.io/solutions/responsive-product-preview-card-using-flexbox-L4ILg36KA4]
+- Live Site URL: [(https://github.com/patelkangana17-arch/product-preview-card-component)]
+
 
 ## My process
 
